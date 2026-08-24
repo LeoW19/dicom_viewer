@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Generated outputs (images, volumes) -- regenerate via scripts/
+output/
+
+# Source DICOM data (large, not tracked)
+data/
+
+# OS cruft
+.DS_Store
+Thumbs.db
